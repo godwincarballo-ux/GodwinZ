@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | CCSJDM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="register-page">
+
+    <div class="register-container">
+
+        <div class="register-left">
+            <div class="register-brand">
+                <img class="register-logo"
+                     src="assets/ccsjdm-logo.png"
+                     alt="City College of San Jose del Monte logo">
+                <strong>CCSJDM</strong>
+            </div>
+
+            <h1>Welcome to City College of San Jose del Monte</h1>
+
+            <p>
+                Create your student account to access our
+                school website and explore our services.
+            </p>
+
+            <div class="register-footer">
+                CITY COLLEGE OF SAN JOSE DEL MONTE
+                <br>
+                BULACAN, PHILIPPINES
+            </div>
+        </div>
+
+        <div class="register-right">
+
+            <h2>Create Account</h2>
+            <p class="register-subtitle">
+                Please complete the form below.
+            </p>
+
+            <form id="createAccountForm">
+
+                <label>Full Name</label>
+                <input type="text" id="regName"
+                    placeholder="Enter your full name" required>
+
+                <label>Student ID</label>
+                <input type="text" id="regStudentId"
+                    placeholder="Enter your Student ID" required>
+
+                <label>Email Address</label>
+                <input type="email" id="regEmail"
+                    placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="regPassword"
+                    placeholder="Create a password" minlength="6" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                    placeholder="Confirm your password" minlength="6" required>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" id="terms" required>
+                    I agree to the terms and conditions.
+                </label>
+
+                <button type="submit" class="btn register-button">
+                    Create Account
+                </button>
+
+                <p id="registerMessage"></p>
+
+            </form>
+
+            <p class="register-bottom">
+                Already registered?
+                <a href="login.html">Login here</a>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
