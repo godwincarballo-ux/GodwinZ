@@ -219,7 +219,7 @@ if (createAccountForm) {
         message.className = "success";
 
         setTimeout(function() {
-            window.location.href = "index.html";
+            window.location.href = "home.html";
         }, 1000);
 
     });
@@ -275,7 +275,7 @@ if (loginForm) {
             message.textContent = "Login successful! Redirecting...";
 
             setTimeout(function() {
-                window.location.href = "index.html";
+                window.location.href = "home.html";
             }, 1000);
 
         } else {
